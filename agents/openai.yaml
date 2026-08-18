@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carvana Car Evaluator"
+  short_description: "Score Carvana vehicles with VIN-first diligence"
+  default_prompt: "Use $carvana-car-evaluator to evaluate this Carvana listing and give me a buy, negotiate, or walk verdict."

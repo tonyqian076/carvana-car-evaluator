@@ -1,0 +1,16 @@
+{
+  "vehicle": "2021 Kia K5 LXS",
+  "vin": "5XXG14J27MG011116",
+  "categories": {
+    "history": {"score": 82, "confidence": 0.75},
+    "mechanical": {"score": 76, "confidence": 0.5},
+    "condition": {"score": 65, "confidence": 0.5},
+    "safety": {"score": 84, "confidence": 1.0},
+    "value": {"score": 74, "confidence": 0.75},
+    "ownership": {"score": 71, "confidence": 0.5},
+    "fit": {"score": 90, "confidence": 1.0},
+    "transaction": {"score": 78, "confidence": 0.75}
+  },
+  "hard_stops": [],
+  "unresolved_caps": ["No independent PPI", "Tire DOT dates not shown"]
+}
